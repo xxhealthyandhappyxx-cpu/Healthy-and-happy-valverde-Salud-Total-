@@ -1,0 +1,61 @@
+{
+  "name": "Healthy & Happy Valverde",
+  "short_name": "Healthy & Happy",
+  "description": "Tu Guía para una Vida Saludable. Consejos, coaching personalizado y hábitos saludables.",
+  "start_url": "/index-home.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2ecc71",
+  "categories": ["health", "fitness", "wellness"],
+  "icons": [
+    {
+      "src": "images/logo-favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "images/logo.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Análisis Nutricional",
+      "short_name": "Análisis",
+      "description": "Solicita tu análisis nutricional gratuito",
+      "url": "/index-home.html#servicios",
+      "icons": [
+        {
+          "src": "images/logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Blog",
+      "short_name": "Blog",
+      "description": "Lee nuestros artículos sobre salud y fitness",
+      "url": "/blog.html",
+      "icons": [
+        {
+          "src": "images/logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
